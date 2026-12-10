@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+py&ds/
+
+# Local settings
+.vscode/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
